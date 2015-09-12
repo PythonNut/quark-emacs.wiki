@@ -78,7 +78,7 @@ _Sorted important first, then alphabetically_
 | `hgignore-mode`          |                        |                     |                      |
 | `gap-mode`               |                        |                     |                      |
 | `fvwm-mode`              |                        |                     |                      |
-| `lispyscript-mode`       |                        |                     |                      |
+| `lispyscript-mode` | Lispyscript | `*.ls` (collides with LiveScript) | :heavy_multiplication_x: |
 | `gitattributes-mode` | Git attributes | `.gitattributes`, `/.git/info/attributes`, `/git/attributes` | :heavy_check_mark:  |
 | `gitconfig-mode` | Git config files | `/.gitconfig`, `/.git/config`, `/git/config`, `/.gitmodules` | :heavy_check_mark:  |
 | `gitignore-mode` | Git ignore files | `/.gitignore`, `/.git/info/exclude`, `/git/ignore` | :heavy_check_mark:  |
