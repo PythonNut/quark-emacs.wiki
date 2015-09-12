@@ -84,6 +84,7 @@ _Sorted important first, then alphabetically_
 | `gitignore-mode` | Git ignore files | `/.gitignore`, `/.git/info/exclude`, `/git/ignore` | :heavy_check_mark:  |
 
 | Package Name (url)       | Language               | File extension(s)   | Status               |
+|--------------------------|------------------------|---------------------|----------------------|
 | `adoc-mode`              |                        |                     |                      |
 | `ahk-mode`               |                        |                     |                      |
 | `apache-mode`            |                        |                     |                      |
