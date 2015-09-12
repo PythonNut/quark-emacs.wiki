@@ -29,13 +29,12 @@ _Sorted important first, then alphabetically_
 | `js2-mode`               | JavaScript             | `*.js`              | :heavy_check_mark:   |
 | `cython-mode`            |  Cython            | `*.pxd`, `*.pyd`, `*.pyi` | :heavy_check_mark: |
 | `coffee-mode` | CoffeeScript | `*.coffee`, `*.iced`, `*.cson`, `Cakefile` | :heavy_check_mark: |
-| `dockerfile-mode`        |                        |                     |                      |
+| `dockerfile-mode`        | Docker configs         | `Dockerfile*`       | :heavy_check_mark:   |
 | `yaml-mode`              | YAML                   | `*.yaml`            | :heavy_check_mark:   |
 | `web-mode`               | HTML/CSS/JS/PHP etc.   | None                | :heavy_check_mark:   |
 | `csv-mode`               | CSV                    | `*.[Cc][Ss][Vv]`    | :heavy_check_mark:   |
 | `csharp-mode`            | C#                     | `*.cs`              | :heavy_check_mark:   |
 | `arduino-mode`           | Arduino Source Files   | `*.pde`, `*.ino`    | :heavy_check_mark:   |
-| `chef-mode`              |                        |                     |                      |
 | `bbcode-mode`            | BBcode                 | `*.bbcode`          | :heavy_check_mark:   |
 | `crontab-mode`           | Chrontab files         | `*.cron(tab)?`      | :heavy_check_mark:   |
 | `chicken-scheme`         |                        |                     |                      |
@@ -59,7 +58,7 @@ _Sorted important first, then alphabetically_
 | `glsl-mode`              |                        |                     |                      |
 | `pkgbuild-mode`          | Arch PKGBUILDs         | `PKGBUILD`          | :heavy_check_mark:   |
 | `batch-mode`             | Batch files            | `*.bat`, `*.cmd`    | :heavy_check_mark:   |
-| `cmake-mode`             |                        |                     |                      |
+| `cmake-mode`  | CMake Makefiles | `*.cmake`, `CMakeLists.txt`           | :heavy_check_mark:   |
 | `php+-mode`              |                        |                     |                      |
 | `puppetfile-mode`        |                        |                     |                      |
 | `puppet-mode`            |                        |                     |                      |
