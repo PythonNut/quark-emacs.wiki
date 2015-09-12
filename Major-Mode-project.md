@@ -41,7 +41,7 @@ _Sorted important first, then alphabetically_
 | `chicken-scheme`         |                        |                     |                      |
 | `clojure-mode` | Clojure | `*.clj`, `*.dtm`, `*.edn`, `*.cljc`, `*.cljx`, `*.cljs`, `(?:build\\|profile).boot` | :heavy_check_mark: |
 | `actionscript-mode`      |                        |                     |                      |
-| `ada-mode`               |                        |                     |                      |
+| `ada-mode`               | ADA                    | Built-in            | :heavy_multiplication_x: |
 | `vala-mode`              |                        |                     |                      |
 | `ssh-config-mode` | OpenSSH Config files | `.ssh/config`, `ssh[d]?_config`, `known_hosts`, `authorized_keys[2]?` | :heavy_check_mark:  |
 | `sml-mode`               |                        |                     |                      |
