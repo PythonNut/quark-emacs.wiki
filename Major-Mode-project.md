@@ -23,24 +23,24 @@ _Sorted important first, then alphabetically_
 | `swift-mode`             |                        |                     |                      |
 | `typescript-mode`        |                        |                     |                      |
 | `vimrc-mode`             |                        |                     |                      |
-| `sage-shell-mode`        |                        |                     |                      |
+| `sage-shell-mode`        | SAGEmath               | `*.sage`            | :heavy_check_mark:   |
 | `racket-mode`            |                        |                     |                      |
 | `php-mode`         | PHP |  `*.php[s345t]?`, `*.phtml`, `Amkfile`, `*amk` | :heavy_check_mark: |
 | `markdown-mode`          |                        |                     |                      |
-| `js2-mode`               |                        |                     |                      |
+| `js2-mode`               | JavaScript             | `*.js`              | :heavy_check_mark:   |
 | `cython-mode`            |  Cython            | `*.pxd`, `*.pyd`, `*.pyi` | :heavy_check_mark: |
 | `coffee-mode` | CoffeeScript | `*.coffee`, `*.iced`, `*.cson`, `Cakefile` | :heavy_check_mark: |
 | `dockerfile-mode`        |                        |                     |                      |
 | `yaml-mode`              | YAML                   | `*.yaml`            | :heavy_check_mark:   |
 | `web-mode`               | HTML/CSS/JS/PHP etc.   | None                | :heavy_check_mark:   |
 | `csv-mode`               |                        |                     |                      |
-| `csharp-mode`            |                        |                     |                      |
+| `csharp-mode`            | C#                     | `*.cs`              | :heavy_check_mark:   |
 | `arduino-mode`           |                        |                     |                      |
 | `chef-mode`              |                        |                     |                      |
 | `bbcode-mode`            |                        |                     |                      |
-| `crontab-mode`           |                        |                     |                      |
+| `crontab-mode`           | Chrontab files         | `*.cron(tab)?`      | :heavy_check_mark:   |
 | `chicken-scheme`         |                        |                     |                      |
-| `clojure-mode`           |                        |                     |                      |
+| `clojure-mode` | Clojure | `*.clj`, `*.dtm`, `*.edn`, `*.cljc`, `*.cljx`, `*.cljs`, `(?:build\\|profile).boot` | :heavy_check_mark: |
 | `actionscript-mode`      |                        |                     |                      |
 | `ada-mode`               |                        |                     |                      |
 | `vala-mode`              |                        |                     |                      |
