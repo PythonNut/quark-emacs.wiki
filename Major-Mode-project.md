@@ -20,7 +20,7 @@ _Sorted important first, then alphabetically_
 | `scala-mode2`            |                        |                     |                      |
 | `scss-mode`              | SCSS                   | `*.scss`            | :heavy_check_mark:   |
 | `swift-mode`             |                        |                     |                      |
-| `typescript-mode`        |                        |                     |                      |
+| `typescript-mode`        | TypeScript             | `*.ts`              | :heavy_check_mark:   |
 | `vimrc-mode`             |                        |                     |                      |
 | `sage-shell-mode`        | SAGEmath               | `*.sage`            | :heavy_check_mark:   |
 | `racket-mode`            |                        |                     |                      |
