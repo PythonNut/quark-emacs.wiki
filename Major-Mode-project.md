@@ -6,7 +6,7 @@ _Sorted important first, then alphabetically_
 | Package Name (url)       | Language               | File extension(s)   | Status               |
 |--------------------------|------------------------|---------------------|----------------------|
 | `scala-mode`             | Scala (<2.0)           |                     | :heavy_multiplication_x: |
-| `elixir-mode`            |                        |                     |                      |
+| `elixir-mode`            | Elixir           `*.elixir`, `*.ex`, `*.exs` | :heavy_check_mark:   |
 | `d-mode`                 | D                      | `*.d[i]?`           | :heavy_check_mark:   |
 | `dart-mode`              | Dart                   | `*.dart` (optional) | :heavy_check_mark:   |
 | `fsharp-mode`            | F#                     | `*.fs[iylx]?        | :heavy_check_mark:   |
