@@ -55,10 +55,10 @@ _Sorted important first, then alphabetically_
 | `fish-mode`              |                        |                     |                      |
 | `django-mode`            |                        |                     |                      |
 | `cuda-mode`              |                        |                     |                      |
-| `fasm-mode`              |                        |                     |                      |
+| `fasm-mode`              | FASM                   | N/A                 | :heavy_multiplication_x: |
 | `glsl-mode`              |                        |                     |                      |
 | `pkgbuild-mode`          | Arch PKGBUILDs         | `PKGBUILD`          | :heavy_check_mark:   |
-| `batch-mode`             |                        |                     |                      |
+| `batch-mode`             | Batch files            | `*.bat`, `*.cmd`    | :heavy_check_mark:   |
 | `cmake-mode`             |                        |                     |                      |
 | `php+-mode`              |                        |                     |                      |
 | `puppetfile-mode`        |                        |                     |                      |
