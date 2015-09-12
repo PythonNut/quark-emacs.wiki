@@ -5,19 +5,19 @@ _Sorted important first, then alphabetically_
 
 | Package Name (url)       | Language               | File extension(s)   | Status               |
 |--------------------------|------------------------|---------------------|----------------------|
-| `scala-mode`             |                        |                     |                      |
+| `scala-mode`             | Scala (<2.0)           |                     | :heavy_multiplication_x: |
 | `elixir-mode`            |                        |                     |                      |
 | `d-mode`                 | D                      | `*.d[i]?`           | :heavy_check_mark:   |
 | `dart-mode`              | Dart                   | `*.dart` (optional) | :heavy_check_mark:   |
 | `fsharp-mode`            |                        |                     |                      |
 | `go-mode`                | Go                     | `*.go`              | :heavy_check_mark:   |
-| `haskell-mode`           |                        |                     |                      |
-| `julia-mode`             |                        |                     |                      |
+| `haskell-mode` | Haskell | *.hcr`, `*.dump-simpl`, `*.ghci`, `*.cabal`, `*.[gh]s`, `*.l[gh]s`, `*.hsc` | Implemented |
+| `julia-mode`             | Julia                  | `*.jl`              | :heavy_check_mark:   |
 | `lua-mode`               | Lua                    | `*.lua`             | :heavy_check_mark:   |
 | `matlab-mode`            |                        |                     |                      |
 | `rust-mode`              | Rust                   | `*.rs`              | :heavy_check_mark:   |
 | `sass-mode`              | Sass                   | `*.sass`            | :heavy_check_mark:   |
-| `scala-mode2`            |                        |                     |                      |
+| `scala-mode2`            | Scala (>2.0)           | `*.scala`, `*.sbt`  | :heavy_check_mark:   |
 | `scss-mode`              | SCSS                   | `*.scss`            | :heavy_check_mark:   |
 | `swift-mode`             | Swift                  | `*.swift`           | :heavy_check_mark:   |
 | `typescript-mode`        | TypeScript             | `*.ts`              | :heavy_check_mark:   |
