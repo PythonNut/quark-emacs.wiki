@@ -66,7 +66,6 @@ _Sorted important first, then alphabetically_
 | `processing-mode`        | Processing | `*.pde` (collides with `arduino`) | :heavy_check_mark: |
 | `nasm-mode`              | NASM Assembly          | N/A                 | :heavy_multiplication_x: |
 | `perl6-mode`             |                        |                     |                      |
-| `ninja-mode`             |                        |                     |                      |
 | `nginx-mode`       | Nginx config files | `nginx.conf`, `/nginx/*.conf` | :heavy_check_mark:   |
 | `handlebars-mode`        |                        |                     |                      |
 | `dylan-mode`             | Dylan                  | `*.dylan`, `*.lid`  | :heavy_check_mark:   |
@@ -173,6 +172,7 @@ _Sorted important first, then alphabetically_
 | `ncl-mode`               |                        |                     |                      |
 | `newlisp-mode`           |                        |                     |                      |
 | `nim-mode`               |                        |                     |                      |
+| `ninja-mode`             |                        |                     |                      |
 | `nix-mode`               |                        |                     |                      |
 | `nsis-mode`              |                        |                     |                      |
 | `omn-mode`               |                        |                     |                      |
