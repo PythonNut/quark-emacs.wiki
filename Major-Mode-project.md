@@ -40,7 +40,7 @@ _Sorted important first, then alphabetically_
 | `crontab-mode`           | Chrontab files         | `*.cron(tab)?`      | :heavy_check_mark:   |
 | `chicken-scheme`         |                        |                     |                      |
 | `clojure-mode` | Clojure | `*.clj`, `*.dtm`, `*.edn`, `*.cljc`, `*.cljx`, `*.cljs`, `(?:build\\|profile).boot` | :heavy_check_mark: |
-| `actionscript-mode`      |                        |                     |                      |
+| `actionscript-mode`      | ActionScript           | `*.as`              | :heavy_check_mark:   |
 | `ada-mode`               | ADA                    | Built-in            | :heavy_multiplication_x: |
 | `vala-mode`              | Vala                   | `*.vala`            | :heavy_check_mark:   |
 | `ssh-config-mode` | OpenSSH Config files | `.ssh/config`, `ssh[d]?_config`, `known_hosts`, `authorized_keys[2]?` | :heavy_check_mark:  |
