@@ -47,8 +47,8 @@ _Sorted important first, then alphabetically_
 | `sml-mode`               |                        |                     |                      |
 | `salt-mode`              |                        |                     |                      |
 | `livescript-mode`        | LiveScript             | `*.ls`, `Slakefile` | :heavy_check_mark:   |
-| `jinja2-mode`            |                        |                     |                      |
-| `j-mode`                 |                        |                     |                      |
+| `jinja2-mode`            | Jinja 2                | `*.jinja2`          | :heavy_check_mark:   |
+| `j-mode`                 | J                      | `"*.ij[rstp]"       | :heavy_check_mark:   |
 | `idris-mode`             |                        |                     |                      |
 | `haml-mode`              | HAML                   | `*.haml`            | :heavy_check_mark:   |
 | `fstar-mode`             |                        |                     |                      |
