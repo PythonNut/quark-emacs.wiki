@@ -9,7 +9,7 @@ _Sorted important first, then alphabetically_
 | `elixir-mode`            |                        |                     |                      |
 | `d-mode`                 | D                      | `*.d[i]?`           | :heavy_check_mark:   |
 | `dart-mode`              | Dart                   | `*.dart` (optional) | :heavy_check_mark:   |
-| `fsharp-mode`            |                        |                     |                      |
+| `fsharp-mode`            | F#                     | `*.fs[iylx]?        | :heavy_check_mark:   |
 | `go-mode`                | Go                     | `*.go`              | :heavy_check_mark:   |
 | `haskell-mode` | Haskell | `*.hcr`, `*.dump-simpl`, `*.ghci`, `*.cabal`, `*.[gh]s`, `*.l[gh]s`, `*.hsc` | :heavy_check_mark: |
 | `julia-mode`             | Julia                  | `*.jl`              | :heavy_check_mark:   |
