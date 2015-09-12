@@ -14,7 +14,7 @@ _Sorted important first, then alphabetically_
 | `haskell-mode` | Haskell | `*.hcr`, `*.dump-simpl`, `*.ghci`, `*.cabal`, `*.[gh]s`, `*.l[gh]s`, `*.hsc` | :heavy_check_mark: |
 | `julia-mode`             | Julia                  | `*.jl`              | :heavy_check_mark:   |
 | `lua-mode`               | Lua                    | `*.lua`             | :heavy_check_mark:   |
-| `matlab-mode`            |                        |                     |                      |
+| `matlab-mode`            | MATLAB        | `*.m` (collides with octave) | :heavy_multiplication_x: |
 | `rust-mode`              | Rust                   | `*.rs`              | :heavy_check_mark:   |
 | `sass-mode`              | Sass                   | `*.sass`            | :heavy_check_mark:   |
 | `scala-mode2`            | Scala (>2.0)           | `*.scala`, `*.sbt`  | :heavy_check_mark:   |
