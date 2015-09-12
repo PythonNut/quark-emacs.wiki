@@ -19,7 +19,7 @@ _Sorted important first, then alphabetically_
 | `rust-mode`              |                        |                     |                      |
 | `sass-mode`              |                        |                     |                      |
 | `scala-mode2`            |                        |                     |                      |
-| `scss-mode`              |                        |                     |                      |
+| `scss-mode`              | SCSS                   | `*.scss`            | Implemented          |
 | `swift-mode`             |                        |                     |                      |
 | `typescript-mode`        |                        |                     |                      |
 | `vimrc-mode`             |                        |                     |                      |
