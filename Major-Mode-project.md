@@ -9,7 +9,7 @@ _Sorted important first, then alphabetically_
 | `scala-mode`             |                        |                     |                      |
 | `elixir-mode`            |                        |                     |                      |
 | `d-mode`                 |                        |                     |                      |
-| `dart-mode`              | Dart                   | `*.dart` (optional) | Implemented          |
+| `dart-mode`              | Dart                   | `*.dart` (optional) | :heavy_check_mark:   |
 | `fsharp-mode`            |                        |                     |                      |
 | `go-mode`                |                        |                     |                      |
 | `haskell-mode`           |                        |                     |                      |
@@ -17,22 +17,22 @@ _Sorted important first, then alphabetically_
 | `lua-mode`               |                        |                     |                      |
 | `matlab-mode`            |                        |                     |                      |
 | `rust-mode`              |                        |                     |                      |
-| `sass-mode`              | Sass                   | `*.sass`            | Implemented          |
+| `sass-mode`              | Sass                   | `*.sass`            | :heavy_check_mark:   |
 | `scala-mode2`            |                        |                     |                      |
-| `scss-mode`              | SCSS                   | `*.scss`            | Implemented          |
+| `scss-mode`              | SCSS                   | `*.scss`            | :heavy_check_mark:   |
 | `swift-mode`             |                        |                     |                      |
 | `typescript-mode`        |                        |                     |                      |
 | `vimrc-mode`             |                        |                     |                      |
 | `sage-shell-mode`        |                        |                     |                      |
 | `racket-mode`            |                        |                     |                      |
-| `php-mode`               | PHP |  `*.php[s345t]?`, `*.phtml`, `Amkfile`, `*amk` | Implemented  |
+| `php-mode`         | PHP |  `*.php[s345t]?`, `*.phtml`, `Amkfile`, `*amk` | :heavy_check_mark: |
 | `markdown-mode`          |                        |                     |                      |
 | `js2-mode`               |                        |                     |                      |
-| `cython-mode`            |  Cython                | `*.pxd`, `*.pyd`, `*.pyi` |  Implemented   |
-| `coffee-mode`            | CoffeeScript |`*.coffee`, `*.iced`, `*.cson`, `Cakefile`|Implemented|
+| `cython-mode`            |  Cython            | `*.pxd`, `*.pyd`, `*.pyi` | :heavy_check_mark: |
+| `coffee-mode` | CoffeeScript | `*.coffee`, `*.iced`, `*.cson`, `Cakefile` | :heavy_check_mark: |
 | `dockerfile-mode`        |                        |                     |                      |
-| `yaml-mode`              | YAML                   | `*.yaml`            | Implemented          |
-| `web-mode`               | HTML/CSS/JS/PHP etc.   | None                | Implemented          |
+| `yaml-mode`              | YAML                   | `*.yaml`            | :heavy_check_mark:   |
+| `web-mode`               | HTML/CSS/JS/PHP etc.   | None                | :heavy_check_mark:   |
 | `csv-mode`               |                        |                     |                      |
 | `csharp-mode`            |                        |                     |                      |
 | `arduino-mode`           |                        |                     |                      |
@@ -44,21 +44,21 @@ _Sorted important first, then alphabetically_
 | `actionscript-mode`      |                        |                     |                      |
 | `ada-mode`               |                        |                     |                      |
 | `vala-mode`              |                        |                     |                      |
-| `ssh-config-mode`        | OpenSSH Config files | `.ssh/config`, `ssh[d]?_config`, `known_hosts`, `authorized_keys[2]?` | Implemented |
+| `ssh-config-mode` | OpenSSH Config files | `.ssh/config`, `ssh[d]?_config`, `known_hosts`, `authorized_keys[2]?` | :heavy_check_mark:  |
 | `sml-mode`               |                        |                     |                      |
 | `salt-mode`              |                        |                     |                      |
-| `livescript-mode`        | LiveScript             | `*.ls`, `Slakefile` | Implemented          |
+| `livescript-mode`        | LiveScript             | `*.ls`, `Slakefile` | :heavy_check_mark:   |
 | `jinja2-mode`            |                        |                     |                      |
 | `j-mode`                 |                        |                     |                      |
 | `idris-mode`             |                        |                     |                      |
-| `haml-mode`              | HAML                   | `*.haml`            | Implemented          |
+| `haml-mode`              | HAML                   | `*.haml`            | :heavy_check_mark:   |
 | `fstar-mode`             |                        |                     |                      |
 | `fish-mode`              |                        |                     |                      |
 | `django-mode`            |                        |                     |                      |
 | `cuda-mode`              |                        |                     |                      |
 | `fasm-mode`              |                        |                     |                      |
 | `glsl-mode`              |                        |                     |                      |
-| `pkgbuild-mode`          | Arch PKGBUILDs         | `PKGBUILD`          | Implemented          |
+| `pkgbuild-mode`          | Arch PKGBUILDs         | `PKGBUILD`          | :heavy_check_mark:   |
 | `batch-mode`             |                        |                     |                      |
 | `cmake-mode`             |                        |                     |                      |
 | `php+-mode`              |                        |                     |                      |
@@ -80,9 +80,9 @@ _Sorted important first, then alphabetically_
 | `gap-mode`               |                        |                     |                      |
 | `fvwm-mode`              |                        |                     |                      |
 | `lispyscript-mode`       |                        |                     |                      |
-| `gitattributes-mode` | Git attributes | `.gitattributes`, `/.git/info/attributes`, `/git/attributes` | Implemented |
-| `gitconfig-mode` | Git config files | `/.gitconfig`, `/.git/config`, `/git/config`, `/.gitmodules` | Implemented |
-| `gitignore-mode` | Git ignore files | `/.gitignore`, `/.git/info/exclude`, `/git/ignore` | Implemented |
+| `gitattributes-mode` | Git attributes | `.gitattributes`, `/.git/info/attributes`, `/git/attributes` | :heavy_check_mark:  |
+| `gitconfig-mode` | Git config files | `/.gitconfig`, `/.git/config`, `/git/config`, `/.gitmodules` | :heavy_check_mark:  |
+| `gitignore-mode` | Git ignore files | `/.gitignore`, `/.git/info/exclude`, `/git/ignore` | :heavy_check_mark:  |
 | `adoc-mode`              |                        |                     |                      |
 | `ahk-mode`               |                        |                     |                      |
 | `apache-mode`            |                        |                     |                      |
@@ -153,7 +153,7 @@ _Sorted important first, then alphabetically_
 | `ldap-mode`              |                        |                     |                      |
 | `ledger-mode`            |                        |                     |                      |
 | `lemon-mode`             |                        |                     |                      |
-| `less-css-mode`          | LESS                   | `*.less`            | Implemented          |
+| `less-css-mode`          | LESS                   | `*.less`            | :heavy_check_mark:   |
 | `lfe-mode`               |                        |                     |                      |
 | `lispyscript-mode`       |                        |                     |                      |
 | `lit-mode`               |                        |                     |                      |
