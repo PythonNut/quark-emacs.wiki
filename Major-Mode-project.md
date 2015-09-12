@@ -71,7 +71,7 @@ _Sorted important first, then alphabetically_
 | `dylan-mode`             | Dylan                  | `*.dylan`, `*.lid`  | :heavy_check_mark:   |
 | `gnuplot`                | GNUplot                | `*.gp`              | :heavy_check_mark:   |
 | `haxe-mode`              | HaXe                   | [(mode is broken)](http://emacs.stackexchange.com/questions/6036/haxe-mode-broken-in-emacs-24-4) | :heavy_multiplication_x: |
-| `literate-coffee-mode`   |                        |                     |                      |
+| `literate-coffee-mode` | Literate Coffeescript  | `*.litcoffee`, `*.coffee.md` | :heavy_check_mark: |
 | `iasm-mode`              | Interactive Assembly  | N/A                 | :heavy_multiplication_x: |
 | `hgignore-mode`          | HG ignore files        | `*.hgignore`        | :heavy_check_mark:   |
 | `gap-mode`               | GAP         | `*.gap`, `*.g`, `*.gd`, `*.gi` | :heavy_check_mark:   |
