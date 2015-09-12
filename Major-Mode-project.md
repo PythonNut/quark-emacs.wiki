@@ -34,7 +34,7 @@ _Sorted important first, then alphabetically_
 | `web-mode`               | HTML/CSS/JS/PHP etc.   | None                | :heavy_check_mark:   |
 | `csv-mode`               | CSV                    | `*.[Cc][Ss][Vv]`    | :heavy_check_mark:   |
 | `csharp-mode`            | C#                     | `*.cs`              | :heavy_check_mark:   |
-| `arduino-mode`           |                        |                     |                      |
+| `arduino-mode`           | Arduino Source Files   | `*.pde`, `*.ino`    | :heavy_check_mark:   |
 | `chef-mode`              |                        |                     |                      |
 | `bbcode-mode`            | BBcode                 | `*.bbcode`          | :heavy_check_mark:   |
 | `crontab-mode`           | Chrontab files         | `*.cron(tab)?`      | :heavy_check_mark:   |
