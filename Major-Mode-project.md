@@ -7,7 +7,7 @@ _Sorted important first, then alphabetically_
 |--------------------------|------------------------|---------------------|----------------------|
 | `scala-mode`             |                        |                     |                      |
 | `elixir-mode`            |                        |                     |                      |
-| `d-mode`                 |                        |                     |                      |
+| `d-mode`                 | D                      | `*.d[i]?`           | :heavy_check_mark:   |
 | `dart-mode`              | Dart                   | `*.dart` (optional) | :heavy_check_mark:   |
 | `fsharp-mode`            |                        |                     |                      |
 | `go-mode`                |                        |                     |                      |
