@@ -54,9 +54,9 @@ _Sorted important first, then alphabetically_
 | `fstar-mode`             |                        |                     |                      |
 | `fish-mode`              | Fish shell       | `*.fish`, `/fish_funced*` | :heavy_check_mark:   |
 | `django-mode`            | Django                 | `*.djhtml`          | :heavy_check_mark:   |
-| `cuda-mode`              |                        |                     |                      |
+| `cuda-mode`              | Nvidia CUDA            | `*.cu`, `*.cuh`     | :heavy_check_mark:   |
 | `fasm-mode`              | FASM                   | N/A                 | :heavy_multiplication_x: |
-| `glsl-mode`              |                        |                     |                      |
+| `glsl-mode`   | OpenGL shaders | `*.vert`, `*.frag`, `*.geom`, `*.glsl` | :heavy_check_mark:   |
 | `pkgbuild-mode`          | Arch PKGBUILDs         | `PKGBUILD`          | :heavy_check_mark:   |
 | `batch-mode`             | Batch files            | `*.bat`, `*.cmd`    | :heavy_check_mark:   |
 | `cmake-mode`  | CMake Makefiles | `*.cmake`, `CMakeLists.txt`           | :heavy_check_mark:   |
@@ -64,10 +64,10 @@ _Sorted important first, then alphabetically_
 | `puppetfile-mode`        | Puppetfiles            | `Puppetfile`        | :heavy_check_mark:   |
 | `puppet-mode`            | Puppet Manifests       | `*.pp`              | :heavy_check_mark:   |
 | `processing-mode`        | Processing | `*.pde` (collides with `arduino`) | :heavy_check_mark: |
-| `nasm-mode`              |                        |                     |                      |
+| `nasm-mode`              | NASM Assembly          | N/A                 | :heavy_multiplication_x: |
 | `perl6-mode`             |                        |                     |                      |
 | `ninja-mode`             |                        |                     |                      |
-| `nginx-mode`             |                        |                     |                      |
+| `nginx-mode`       | Nginx config files | `nginx.conf`, `/nginx/*.conf` | :heavy_check_mark:   |
 | `handlebars-mode`        |                        |                     |                      |
 | `dylan-mode`             | Dylan                  | `*.dylan`, `*.lid`  | :heavy_check_mark:   |
 | `gnuplot`                | GNUplot                | `*.gp`              | :heavy_check_mark:   |
@@ -76,7 +76,6 @@ _Sorted important first, then alphabetically_
 | `iasm-mode`              | Interactive Assembly  | N/A                 | :heavy_multiplication_x: |
 | `hgignore-mode`          | HG ignore files        | `*.hgignore`        | :heavy_check_mark:   |
 | `gap-mode`               |                        |                     |                      |
-| `fvwm-mode`              |                        |                     |                      |
 | `lispyscript-mode` | Lispyscript | `*.ls` (collides with LiveScript) | :heavy_multiplication_x: |
 | `gitattributes-mode` | Git attributes | `.gitattributes`, `/.git/info/attributes`, `/git/attributes` | :heavy_check_mark:  |
 | `gitconfig-mode` | Git config files | `/.gitconfig`, `/.git/config`, `/git/config`, `/.gitmodules` | :heavy_check_mark:  |
@@ -118,6 +117,7 @@ _Sorted important first, then alphabetically_
 | `feature-mode`           |                        |                     |                      |
 | `foreman-mode`           |                        |                     |                      |
 | `fountain-mode`          |                        |                     |                      |
+| `fvwm-mode`              |                        |                     |                      |
 | `ggo-mode`               |                        |                     |                      |
 | `gherkin-mode`           |                        |                     |                      |
 | `gmail-message-mode`     |                        |                     |                      |
