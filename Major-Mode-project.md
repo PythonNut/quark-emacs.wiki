@@ -44,8 +44,8 @@ _Sorted important first, then alphabetically_
 | `ada-mode`               | ADA                    | Built-in            | :heavy_multiplication_x: |
 | `vala-mode`              | Vala                   | `*.vala`            | :heavy_check_mark:   |
 | `ssh-config-mode` | OpenSSH Config files | `.ssh/config`, `ssh[d]?_config`, `known_hosts`, `authorized_keys[2]?` | :heavy_check_mark:  |
-| `sml-mode`               |                        |                     |                      |
-| `salt-mode`              |                        |                     |                      |
+| `sml-mode`            | Standard ML | `*.sml`, `*.sig`, `*.cm`, `*.grm` | :heavy_check_mark:   |
+| `salt-mode`              | Salt state files       | `*.sls`             | :heavy_check_mark:   |
 | `livescript-mode`        | LiveScript             | `*.ls`, `Slakefile` | :heavy_check_mark:   |
 | `jinja2-mode`            | Jinja 2                | `*.jinja2`          | :heavy_check_mark:   |
 | `j-mode`                 | J                      | `*.ij[rstp]`        | :heavy_check_mark:   |
