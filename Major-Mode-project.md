@@ -70,8 +70,8 @@ _Sorted important first, then alphabetically_
 | `nginx-mode`             |                        |                     |                      |
 | `scala-mode`             |                        |                     |                      |
 | `handlebars-mode`        |                        |                     |                      |
-| `dylan-mode`             | GNUplot                | `*.gp`              | :heavy_check_mark:   |
-| `gnuplot-mode`           |                        |                     |                      |
+| `dylan-mode`             |                        |                     |                      |
+| `gnuplot`                | GNUplot                | `*.gp`              | :heavy_check_mark:   |
 | `haxe-mode`              | HaXe                   | [(mode is broken)](http://emacs.stackexchange.com/questions/6036/haxe-mode-broken-in-emacs-24-4) | :heavy_multiplication_x: |
 | `literate-coffee-mode`   |                        |                     |                      |
 | `iasm-mode`              |                        |                     |                      |
