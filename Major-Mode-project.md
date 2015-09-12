@@ -42,7 +42,7 @@ _Sorted important first, then alphabetically_
 | `clojure-mode` | Clojure | `*.clj`, `*.dtm`, `*.edn`, `*.cljc`, `*.cljx`, `*.cljs`, `(?:build\\|profile).boot` | :heavy_check_mark: |
 | `actionscript-mode`      |                        |                     |                      |
 | `ada-mode`               | ADA                    | Built-in            | :heavy_multiplication_x: |
-| `vala-mode`              |                        |                     |                      |
+| `vala-mode`              | Vala                   | `*.vala`            | :heavy_check_mark:   |
 | `ssh-config-mode` | OpenSSH Config files | `.ssh/config`, `ssh[d]?_config`, `known_hosts`, `authorized_keys[2]?` | :heavy_check_mark:  |
 | `sml-mode`               |                        |                     |                      |
 | `salt-mode`              |                        |                     |                      |
@@ -82,6 +82,8 @@ _Sorted important first, then alphabetically_
 | `gitattributes-mode` | Git attributes | `.gitattributes`, `/.git/info/attributes`, `/git/attributes` | :heavy_check_mark:  |
 | `gitconfig-mode` | Git config files | `/.gitconfig`, `/.git/config`, `/git/config`, `/.gitmodules` | :heavy_check_mark:  |
 | `gitignore-mode` | Git ignore files | `/.gitignore`, `/.git/info/exclude`, `/git/ignore` | :heavy_check_mark:  |
+
+| Package Name (url)       | Language               | File extension(s)   | Status               |
 | `adoc-mode`              |                        |                     |                      |
 | `ahk-mode`               |                        |                     |                      |
 | `apache-mode`            |                        |                     |                      |
