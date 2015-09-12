@@ -28,7 +28,7 @@ _Sorted important first, then alphabetically_
 | `php-mode`               |                        |                     |                      |
 | `markdown-mode`          |                        |                     |                      |
 | `js2-mode`               |                        |                     |                      |
-| `cython-mode`            |                        |                     |                      |
+| `cython-mode`            |  Cython                | `*.pxd`, `*.pyd`, `*.pyi` |  Implemented                   |
 | `coffee-mode`            |                        |                     |                      |
 | `dockerfile-mode`        |                        |                     |                      |
 | `yaml-mode`              |                        |                     |                      |
