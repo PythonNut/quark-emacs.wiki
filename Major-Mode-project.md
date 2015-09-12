@@ -65,7 +65,7 @@ _Sorted important first, then alphabetically_
 | `puppet-mode`            | Puppet Manifests       | `*.pp`              | :heavy_check_mark:   |
 | `processing-mode`        | Processing | `*.pde` (collides with `arduino`) | :heavy_check_mark: |
 | `nasm-mode`              | NASM Assembly          | N/A                 | :heavy_multiplication_x: |
-| `perl6-mode`             |                        |                     |                      |
+| `perl6-mode`             | Perl 6                 | `*.p[lm]?6`         | :heavy_check_mark:   |
 | `nginx-mode`       | Nginx config files | `nginx.conf`, `/nginx/*.conf` | :heavy_check_mark:   |
 | `handlebars-mode`        | Mustache templates | `*.handlebars`, `*.hbs` | :heavy_check_mark:   |
 | `dylan-mode`             | Dylan                  | `*.dylan`, `*.lid`  | :heavy_check_mark:   |
