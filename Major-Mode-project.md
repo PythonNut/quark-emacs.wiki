@@ -13,19 +13,19 @@ _Sorted important first, then alphabetically_
 | `go-mode`                | Go                     | `*.go`              | :heavy_check_mark:   |
 | `haskell-mode`           |                        |                     |                      |
 | `julia-mode`             |                        |                     |                      |
-| `lua-mode`               |                        |                     |                      |
+| `lua-mode`               | Lua                    | `*.lua`             | :heavy_check_mark:   |
 | `matlab-mode`            |                        |                     |                      |
-| `rust-mode`              |                        |                     |                      |
+| `rust-mode`              | Rust                   | `*.rs`              | :heavy_check_mark:   |
 | `sass-mode`              | Sass                   | `*.sass`            | :heavy_check_mark:   |
 | `scala-mode2`            |                        |                     |                      |
 | `scss-mode`              | SCSS                   | `*.scss`            | :heavy_check_mark:   |
-| `swift-mode`             |                        |                     |                      |
+| `swift-mode`             | Swift                  | `*.swift`           | :heavy_check_mark:   |
 | `typescript-mode`        | TypeScript             | `*.ts`              | :heavy_check_mark:   |
-| `vimrc-mode`             |                        |                     |                      |
+| `vimrc-mode`             | Vim      | `*.vim`, `[._]?g?vimrc`, `*.exrc` | :heavy_check_mark:   |
 | `sage-shell-mode`        | SAGEmath               | `*.sage`            | :heavy_check_mark:   |
 | `racket-mode`            |                        |                     |                      |
 | `php-mode`         | PHP |  `*.php[s345t]?`, `*.phtml`, `Amkfile`, `*amk` | :heavy_check_mark: |
-| `markdown-mode`          |                        |                     |                      |
+| `markdown-mode`          | Markdown               | `*.text`, `*.md`    | :heavy_check_mark:   |
 | `js2-mode`               | JavaScript             | `*.js`              | :heavy_check_mark:   |
 | `cython-mode`            |  Cython            | `*.pxd`, `*.pyd`, `*.pyi` | :heavy_check_mark: |
 | `coffee-mode` | CoffeeScript | `*.coffee`, `*.iced`, `*.cson`, `Cakefile` | :heavy_check_mark: |
