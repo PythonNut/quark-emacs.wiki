@@ -32,7 +32,7 @@ _Sorted important first, then alphabetically_
 | `dockerfile-mode`        |                        |                     |                      |
 | `yaml-mode`              | YAML                   | `*.yaml`            | :heavy_check_mark:   |
 | `web-mode`               | HTML/CSS/JS/PHP etc.   | None                | :heavy_check_mark:   |
-| `csv-mode`               |                        |                     |                      |
+| `csv-mode`               | CSV                    | `*.[Cc][Ss][Vv]`    | :heavy_check_mark:   |
 | `csharp-mode`            | C#                     | `*.cs`              | :heavy_check_mark:   |
 | `arduino-mode`           |                        |                     |                      |
 | `chef-mode`              |                        |                     |                      |
