@@ -60,9 +60,9 @@ _Sorted important first, then alphabetically_
 | `pkgbuild-mode`          | Arch PKGBUILDs         | `PKGBUILD`          | :heavy_check_mark:   |
 | `batch-mode`             | Batch files            | `*.bat`, `*.cmd`    | :heavy_check_mark:   |
 | `cmake-mode`  | CMake Makefiles | `*.cmake`, `CMakeLists.txt`           | :heavy_check_mark:   |
-| `php+-mode`              |                        |                     |                      |
-| `puppetfile-mode`        |                        |                     |                      |
-| `puppet-mode`            |                        |                     |                      |
+| `php+-mode`              | PHP + Zend            | No longer maintained | :heavy_multiplication_x: |
+| `puppetfile-mode`        | Puppetfiles            | `Puppetfile`        | :heavy_check_mark:   |
+| `puppet-mode`            | Puppet Manifests       | `*.pp`              | :heavy_check_mark:   |
 | `processing-mode`        | Processing | `*.pde` (collides with `arduino`) | :heavy_check_mark: |
 | `nasm-mode`              |                        |                     |                      |
 | `perl6-mode`             |                        |                     |                      |
@@ -73,8 +73,8 @@ _Sorted important first, then alphabetically_
 | `gnuplot`                | GNUplot                | `*.gp`              | :heavy_check_mark:   |
 | `haxe-mode`              | HaXe                   | [(mode is broken)](http://emacs.stackexchange.com/questions/6036/haxe-mode-broken-in-emacs-24-4) | :heavy_multiplication_x: |
 | `literate-coffee-mode`   |                        |                     |                      |
-| `iasm-mode`              |                        |                     |                      |
-| `hgignore-mode`          |                        |                     |                      |
+| `iasm-mode`              | Interactive Assembly  | N/A                 | :heavy_multiplication_x: |
+| `hgignore-mode`          | HG ignore files        | `*.hgignore`        | :heavy_check_mark:   |
 | `gap-mode`               |                        |                     |                      |
 | `fvwm-mode`              |                        |                     |                      |
 | `lispyscript-mode` | Lispyscript | `*.ls` (collides with LiveScript) | :heavy_multiplication_x: |
