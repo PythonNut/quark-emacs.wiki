@@ -72,7 +72,7 @@ _Sorted important first, then alphabetically_
 | `handlebars-mode`        |                        |                     |                      |
 | `dylan-mode`             |                        |                     |                      |
 | `gnuplot-mode`           |                        |                     |                      |
-| `haxe-mode`              |                        |                     |                      |
+| `haxe-mode`              | HaXe                   | [(mode is broken)[http://emacs.stackexchange.com/questions/6036/haxe-mode-broken-in-emacs-24-4] | :heavy_multiplication_x: |
 | `literate-coffee-mode`   |                        |                     |                      |
 | `iasm-mode`              |                        |                     |                      |
 | `hgignore-mode`          |                        |                     |                      |
