@@ -75,7 +75,7 @@ _Sorted important first, then alphabetically_
 | `literate-coffee-mode`   |                        |                     |                      |
 | `iasm-mode`              | Interactive Assembly  | N/A                 | :heavy_multiplication_x: |
 | `hgignore-mode`          | HG ignore files        | `*.hgignore`        | :heavy_check_mark:   |
-| `gap-mode`               |                        |                     |                      |
+| `gap-mode`               | GAP         | `*.gap`, `*.g`, `*.gd`, `*.gi` | :heavy_check_mark:   |
 | `lispyscript-mode` | Lispyscript | `*.ls` (collides with LiveScript) | :heavy_multiplication_x: |
 | `gitattributes-mode` | Git attributes | `.gitattributes`, `/.git/info/attributes`, `/git/attributes` | :heavy_check_mark:  |
 | `gitconfig-mode` | Git config files | `/.gitconfig`, `/.git/config`, `/git/config`, `/.gitmodules` | :heavy_check_mark:  |
