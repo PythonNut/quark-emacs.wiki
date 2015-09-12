@@ -28,11 +28,11 @@ _Sorted important first, then alphabetically_
 | `php-mode`               |                        |                     |                      |
 | `markdown-mode`          |                        |                     |                      |
 | `js2-mode`               |                        |                     |                      |
-| `cython-mode`            |  Cython                | `*.pxd`, `*.pyd`, `*.pyi` |  Implemented                   |
+| `cython-mode`            |  Cython                | `*.pxd`, `*.pyd`, `*.pyi` |  Implemented   |
 | `coffee-mode`            |                        |                     |                      |
 | `dockerfile-mode`        |                        |                     |                      |
 | `yaml-mode`              |                        |                     |                      |
-| `web-mode`               |                        |                     |                      |
+| `web-mode`               | HTML/CSS/JS/PHP etc.   | None                | Implemented          |
 | `csv-mode`               |                        |                     |                      |
 | `csharp-mode`            |                        |                     |                      |
 | `arduino-mode`           |                        |                     |                      |
