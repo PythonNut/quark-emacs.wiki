@@ -9,7 +9,7 @@ _Sorted important first, then alphabetically_
 | `elixir-mode`            | Elixir         | `*.elixir`, `*.ex`, `*.exs` | :heavy_check_mark:   |
 | `d-mode`                 | D                      | `*.d[i]?`           | :heavy_check_mark:   |
 | `dart-mode`              | Dart                   | `*.dart` (optional) | :heavy_check_mark:   |
-| `fsharp-mode`            | F#                     | `*.fs[iylx]?        | :heavy_check_mark:   |
+| `fsharp-mode`            | F#                     | `*.fs[iylx]?`       | :heavy_check_mark:   |
 | `go-mode`                | Go                     | `*.go`              | :heavy_check_mark:   |
 | `haskell-mode` | Haskell | `*.hcr`, `*.dump-simpl`, `*.ghci`, `*.cabal`, `*.[gh]s`, `*.l[gh]s`, `*.hsc` | :heavy_check_mark: |
 | `julia-mode`             | Julia                  | `*.jl`              | :heavy_check_mark:   |
@@ -19,6 +19,7 @@ _Sorted important first, then alphabetically_
 | `sass-mode`              | Sass                   | `*.sass`            | :heavy_check_mark:   |
 | `scala-mode2`            | Scala (>2.0)           | `*.scala`, `*.sbt`  | :heavy_check_mark:   |
 | `scss-mode`              | SCSS                   | `*.scss`            | :heavy_check_mark:   |
+| `less-css-mode`          | LESS                   | `*.less`            | :heavy_check_mark:   |
 | `swift-mode`             | Swift                  | `*.swift`           | :heavy_check_mark:   |
 | `typescript-mode`        | TypeScript             | `*.ts`              | :heavy_check_mark:   |
 | `vimrc-mode`             | Vim      | `*.vim`, `[._]?g?vimrc`, `*.exrc` | :heavy_check_mark:   |
@@ -153,7 +154,6 @@ _Sorted important first, then alphabetically_
 | `ldap-mode`              |                        |                     |                      |
 | `ledger-mode`            |                        |                     |                      |
 | `lemon-mode`             |                        |                     |                      |
-| `less-css-mode`          | LESS                   | `*.less`            | :heavy_check_mark:   |
 | `lfe-mode`               |                        |                     |                      |
 | `lispyscript-mode`       |                        |                     |                      |
 | `lit-mode`               |                        |                     |                      |
