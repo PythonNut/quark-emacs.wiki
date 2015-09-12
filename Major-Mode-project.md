@@ -11,7 +11,7 @@ _Sorted important first, then alphabetically_
 | `dart-mode`              | Dart                   | `*.dart` (optional) | :heavy_check_mark:   |
 | `fsharp-mode`            |                        |                     |                      |
 | `go-mode`                | Go                     | `*.go`              | :heavy_check_mark:   |
-| `haskell-mode` | Haskell | *.hcr`, `*.dump-simpl`, `*.ghci`, `*.cabal`, `*.[gh]s`, `*.l[gh]s`, `*.hsc` | Implemented |
+| `haskell-mode` | Haskell | `*.hcr`, `*.dump-simpl`, `*.ghci`, `*.cabal`, `*.[gh]s`, `*.l[gh]s`, `*.hsc` | Implemented |
 | `julia-mode`             | Julia                  | `*.jl`              | :heavy_check_mark:   |
 | `lua-mode`               | Lua                    | `*.lua`             | :heavy_check_mark:   |
 | `matlab-mode`            |                        |                     |                      |
