@@ -5,7 +5,6 @@ _Sorted important first, then alphabetically_
 
 | Package Name (url)       | Language               | File extension(s)   | Status               |
 |--------------------------|------------------------|---------------------|----------------------|
-| `gitignore-mode`         |                        |                     |                      |
 | `scala-mode`             |                        |                     |                      |
 | `elixir-mode`            |                        |                     |                      |
 | `d-mode`                 |                        |                     |                      |
