@@ -36,7 +36,7 @@ _Sorted important first, then alphabetically_
 | `csharp-mode`            | C#                     | `*.cs`              | :heavy_check_mark:   |
 | `arduino-mode`           |                        |                     |                      |
 | `chef-mode`              |                        |                     |                      |
-| `bbcode-mode`            |                        |                     |                      |
+| `bbcode-mode`            | BBcode                 | `*.bbcode`          | :heavy_check_mark:   |
 | `crontab-mode`           | Chrontab files         | `*.cron(tab)?`      | :heavy_check_mark:   |
 | `chicken-scheme`         |                        |                     |                      |
 | `clojure-mode` | Clojure | `*.clj`, `*.dtm`, `*.edn`, `*.cljc`, `*.cljx`, `*.cljs`, `(?:build\\|profile).boot` | :heavy_check_mark: |
