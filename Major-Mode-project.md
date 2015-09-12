@@ -51,7 +51,7 @@ _Sorted important first, then alphabetically_
 | `j-mode`                 | J                      | `*.ij[rstp]`        | :heavy_check_mark:   |
 | `idris-mode`             |                        |                     |                      |
 | `haml-mode`              | HAML                   | `*.haml`            | :heavy_check_mark:   |
-| `fstar-mode`             |                        |                     |                      |
+| `fstar-mode`             | F*                     | `*.fsti?`           | :heavy_check_mark:   |
 | `fish-mode`              | Fish shell       | `*.fish`, `/fish_funced*` | :heavy_check_mark:   |
 | `django-mode`            | Django                 | `*.djhtml`          | :heavy_check_mark:   |
 | `cuda-mode`              | Nvidia CUDA            | `*.cu`, `*.cuh`     | :heavy_check_mark:   |
