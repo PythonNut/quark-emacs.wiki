@@ -48,12 +48,12 @@ _Sorted important first, then alphabetically_
 | `salt-mode`              |                        |                     |                      |
 | `livescript-mode`        | LiveScript             | `*.ls`, `Slakefile` | :heavy_check_mark:   |
 | `jinja2-mode`            | Jinja 2                | `*.jinja2`          | :heavy_check_mark:   |
-| `j-mode`                 | J                      | `*.ij[rstp]`       | :heavy_check_mark:   |
+| `j-mode`                 | J                      | `*.ij[rstp]`        | :heavy_check_mark:   |
 | `idris-mode`             |                        |                     |                      |
 | `haml-mode`              | HAML                   | `*.haml`            | :heavy_check_mark:   |
 | `fstar-mode`             |                        |                     |                      |
-| `fish-mode`              |                        |                     |                      |
-| `django-mode`            |                        |                     |                      |
+| `fish-mode`              | Fish shell       | `*.fish`, `/fish_funced*` | :heavy_check_mark:   |
+| `django-mode`            | Django                 | `*.djhtml`          | :heavy_check_mark:   |
 | `cuda-mode`              |                        |                     |                      |
 | `fasm-mode`              | FASM                   | N/A                 | :heavy_multiplication_x: |
 | `glsl-mode`              |                        |                     |                      |
@@ -63,14 +63,13 @@ _Sorted important first, then alphabetically_
 | `php+-mode`              |                        |                     |                      |
 | `puppetfile-mode`        |                        |                     |                      |
 | `puppet-mode`            |                        |                     |                      |
-| `processing-mode`        |                        |                     |                      |
+| `processing-mode`        | Processing | `*.pde` (collides with `arduino`) | :heavy_check_mark: |
 | `nasm-mode`              |                        |                     |                      |
 | `perl6-mode`             |                        |                     |                      |
 | `ninja-mode`             |                        |                     |                      |
 | `nginx-mode`             |                        |                     |                      |
-| `scala-mode`             |                        |                     |                      |
 | `handlebars-mode`        |                        |                     |                      |
-| `dylan-mode`             |                        |                     |                      |
+| `dylan-mode`             | Dylan                  | `*.dylan`, `*.lid`  | :heavy_check_mark:   |
 | `gnuplot`                | GNUplot                | `*.gp`              | :heavy_check_mark:   |
 | `haxe-mode`              | HaXe                   | [(mode is broken)](http://emacs.stackexchange.com/questions/6036/haxe-mode-broken-in-emacs-24-4) | :heavy_multiplication_x: |
 | `literate-coffee-mode`   |                        |                     |                      |
