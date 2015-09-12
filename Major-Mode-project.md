@@ -67,7 +67,7 @@ _Sorted important first, then alphabetically_
 | `nasm-mode`              | NASM Assembly          | N/A                 | :heavy_multiplication_x: |
 | `perl6-mode`             |                        |                     |                      |
 | `nginx-mode`       | Nginx config files | `nginx.conf`, `/nginx/*.conf` | :heavy_check_mark:   |
-| `handlebars-mode`        |                        |                     |                      |
+| `handlebars-mode`        | Mustache templates | `*.handlebars`, `*.hbs` | :heavy_check_mark:   |
 | `dylan-mode`             | Dylan                  | `*.dylan`, `*.lid`  | :heavy_check_mark:   |
 | `gnuplot`                | GNUplot                | `*.gp`              | :heavy_check_mark:   |
 | `haxe-mode`              | HaXe                   | [(mode is broken)](http://emacs.stackexchange.com/questions/6036/haxe-mode-broken-in-emacs-24-4) | :heavy_multiplication_x: |
