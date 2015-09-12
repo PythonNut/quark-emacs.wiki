@@ -9,7 +9,7 @@ _Sorted important first, then alphabetically_
 | `scala-mode`             |                        |                     |                      |
 | `elixir-mode`            |                        |                     |                      |
 | `d-mode`                 |                        |                     |                      |
-| `dart-mode`              |                        |                     |                      |
+| `dart-mode`              | Dart                   | `*.dart`            | Implemented          |
 | `fsharp-mode`            |                        |                     |                      |
 | `go-mode`                |                        |                     |                      |
 | `haskell-mode`           |                        |                     |                      |
