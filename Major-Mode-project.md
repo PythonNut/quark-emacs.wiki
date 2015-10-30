@@ -79,6 +79,7 @@ _Sorted important first, then alphabetically_
 | `gitattributes-mode` | Git attributes | `.gitattributes`, `/.git/info/attributes`, `/git/attributes` | :heavy_check_mark:  |
 | `gitconfig-mode` | Git config files | `/.gitconfig`, `/.git/config`, `/git/config`, `/.gitmodules` | :heavy_check_mark:  |
 | `gitignore-mode` | Git ignore files | `/.gitignore`, `/.git/info/exclude`, `/git/ignore` | :heavy_check_mark:  |
+| `hy-mode`                | Hy files                | `*.hy`               | :heavy_check_mark:  |
 
 | Package Name (url)       | Language               | File extension(s)   | Status               |
 |--------------------------|------------------------|---------------------|----------------------|
@@ -130,7 +131,6 @@ _Sorted important first, then alphabetically_
 | `hamlet-mode`            |                        |                     |                      |
 | `hoa-pp-mode`            |                        |                     |                      |
 | `homebrew-mode`          |                        |                     |                      |
-| `hy-mode`                |                        |                     |                      |
 | `identica-mode`          |                        |                     |                      |
 | `inform7-mode`           |                        |                     |                      |
 | `io-mode`                |                        |                     |                      |
